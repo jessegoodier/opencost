@@ -1,0 +1,172 @@
+.github/actions/sign-image/action.yaml
+  h_cca6aa2712613d 7
+.github/workflows/build-and-publish-release.yml
+  h_cca6aa2712613d 64-76
+.github/workflows/sbom.yml
+  h_cca6aa2712613d 76
+CONTRIBUTING.md
+  h_cca6aa2712613d 9,15,185
+Dockerfile.cross
+  h_cca6aa2712613d 5,13-16
+GOVERNANCE.md
+  h_cca6aa2712613d 20,83
+MAINTAINERS.md
+  h_cca6aa2712613d 40
+README.md
+  h_cca6aa2712613d 76,78-81,291
+ROADMAP.md
+  h_cca6aa2712613d 14
+core/go.mod
+  h_cca6aa2712613d 3
+core/pkg/nodestats/formatter.go
+  h_cca6aa2712613d 5-6,39-40,42
+core/pkg/nodestats/formatter_test.go
+  h_cca6aa2712613d 1-77
+core/pkg/opencost/allocation_test.go
+  h_cca6aa2712613d 4073-4194
+core/pkg/opencost/asset.go
+  h_cca6aa2712613d 3051-3063,3184-3185,3188-3189,3599-3601
+core/pkg/opencost/asset_accumulate_keys_test.go
+  h_cca6aa2712613d 1-83
+core/pkg/opencost/window.go
+  h_cca6aa2712613d 295,940
+core/pkg/opencost/window_test.go
+  h_cca6aa2712613d 711-764,1668-1699
+core/pkg/util/fileutil/locks_unix.go
+  h_cca6aa2712613d 129-131
+core/pkg/util/promutil/promutil.go
+  h_cca6aa2712613d 157-183
+core/pkg/util/promutil/promutil_test.go
+  h_cca6aa2712613d 351-402
+go.mod
+  h_cca6aa2712613d 10,153
+go.sum
+  h_cca6aa2712613d 252-253
+justfile
+  h_cca6aa2712613d 5,98,111,131,143
+modules/collector-source/go.mod
+  h_cca6aa2712613d 5
+modules/collector-source/pkg/collector/collector.go
+  h_cca6aa2712613d 1385,1406,2477-2478
+modules/collector-source/pkg/collector/collector_test.go
+  h_cca6aa2712613d 1-89
+modules/collector-source/pkg/collector/metricsquerier_test.go
+  h_cca6aa2712613d 10,14-16,993-1028
+modules/collector-source/pkg/metric/aggregator/info.go
+  h_cca6aa2712613d 35
+modules/collector-source/pkg/metric/collector.go
+  h_cca6aa2712613d 204-212,215
+modules/collector-source/pkg/util/helper.go
+  h_cca6aa2712613d 14,16-19
+modules/collector-source/pkg/util/helper_test.go
+  h_cca6aa2712613d 1-32
+modules/pricing/basic/go.mod
+  h_cca6aa2712613d 117
+modules/pricing/public/go.mod
+  h_cca6aa2712613d 119
+modules/prometheus-source/README.md
+  h_cca6aa2712613d 10
+modules/prometheus-source/go.mod
+  h_cca6aa2712613d 3
+modules/prometheus-source/pkg/prom/metricsquerier.go
+  h_cca6aa2712613d 1166
+pkg/cloud/aws/athenaquerier.go
+  h_cca6aa2712613d 23-30,133-139,155-166,168-171,177-180
+pkg/cloud/aws/athenaquerier_test.go
+  h_cca6aa2712613d 6,20-27,29,115-122,124,171-173,179-182,184,371-378,380,439-447,449,474-482,484,555-562,567-576,579-581,610,634,659,684,703,736,748,933-982
+pkg/cloud/aws/provider.go
+  h_cca6aa2712613d 1541-1549,1551,2353-2354
+pkg/cloud/aws/provider_test.go
+  h_cca6aa2712613d 1557-1615
+pkg/cloud/azure/provider.go
+  h_cca6aa2712613d 1521,1536-1539,1543,1567-1617,2028,2042,2054,2063-2064,2074-2075
+pkg/cloud/azure/provider_test.go
+  h_cca6aa2712613d 332-363,680-683,734-765,778
+pkg/cloud/config/configurations_test.go
+  h_cca6aa2712613d 260-277
+pkg/cloud/gcp/bigqueryconfiguration.go
+  h_cca6aa2712613d 227-231
+pkg/cloud/gcp/bigqueryconfiguration_test.go
+  h_cca6aa2712613d 666-680,697
+pkg/cloud/gcp/provider.go
+  h_cca6aa2712613d 161-164,741-744,1584-1585,1742
+pkg/cloud/gcp/provider_test.go
+  h_cca6aa2712613d 63-74,237-269,1071-1077,1471-1479
+pkg/cloud/gcp/test/c4_skus.json
+  h_cca6aa2712613d 1-85
+pkg/cloud/oracle/partnumbers/shape_part_numbers.json
+  h_cca6aa2712613d 368-373,398-403
+pkg/cloud/oracle/product.go
+  h_cca6aa2712613d 12-16
+pkg/cloud/oracle/provider.go
+  h_cca6aa2712613d 8,29-39,50,85-87,148,339-343,346-379
+pkg/cloud/oracle/provider_test.go
+  h_cca6aa2712613d 5-7,10,12,17,19,119,231-327
+pkg/cloud/oracle/ratecard.go
+  h_cca6aa2712613d 7,12,126-130,132-134,138-149,171,173,178,189,228-231,303-312
+pkg/cloud/oracle/ratecard_test.go
+  h_cca6aa2712613d 130,132,135,156-212,295-318
+pkg/cloud/oracle/test/prices_usd.json
+  h_cca6aa2712613d 8238-8271
+pkg/cloud/provider/cloud_test.go
+  h_cca6aa2712613d 563-622
+pkg/cloud/provider/csvprovider.go
+  h_cca6aa2712613d 174
+pkg/cloud/stackit/pim.go
+  h_cca6aa2712613d 18
+pkg/cmd/costmodel/costmodel.go
+  h_cca6aa2712613d 6,234-243,421,427,429,441-442
+pkg/cmd/costmodel/costmodel_test.go
+  h_cca6aa2712613d 5,7,17-19,21-23,25-30,32,35-39,41,43,48-65
+pkg/costmodel/aggregation.go
+  h_cca6aa2712613d 167-169
+pkg/costmodel/aggregation_test.go
+  h_cca6aa2712613d 329-346,521-547,559-574
+pkg/costmodel/allocation_helpers.go
+  h_cca6aa2712613d 15,811,820
+pkg/costmodel/allocation_helpers_gpu_test.go
+  h_cca6aa2712613d 1-495
+pkg/costmodel/allocation_helpers_test.go
+  h_cca6aa2712613d 468-536
+pkg/costmodel/containerkeys.go
+  h_cca6aa2712613d 225-226
+pkg/costmodel/containerkeys_test.go
+  h_cca6aa2712613d 1-89
+pkg/costmodel/metrics.go
+  h_cca6aa2712613d 679-680,683,861-876
+pkg/costmodel/metrics_test.go
+  h_cca6aa2712613d 1-73
+pkg/currency/README.md
+  h_cca6aa2712613d 28,30-47,63-64,76-78,84-86
+pkg/currency/allratestoday.go
+  h_cca6aa2712613d 1-97
+pkg/currency/allratestoday_test.go
+  h_cca6aa2712613d 1-74
+pkg/currency/converter.go
+  h_cca6aa2712613d 32-36,47-58
+pkg/currency/converter_test.go
+  h_cca6aa2712613d 226-270
+pkg/currency/types.go
+  h_cca6aa2712613d 7-14,17-18,23-30
+pkg/inferencecost/aggregate.go
+  h_cca6aa2712613d 148-149
+pkg/inferencecost/aggregate_test.go
+  h_cca6aa2712613d 255-327
+pkg/mcp/server.go
+  h_cca6aa2712613d 1332-1336
+pkg/mcp/server_test.go
+  h_cca6aa2712613d 1117-1120,1131-1132,1147-1148,1177-1178,1200-1201,1225-1228,1253-1256,1278-1279,1316-1317,1350-1383
+pkg/util/watcher/configwatchers.go
+  h_cca6aa2712613d 10,98-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0c8bae6522290c82af982a96174d35d8df60d0b7",
+  "prompts": {},
+  "humans": {
+    "h_cca6aa2712613d": {
+      "author": "jesse goodier <31039225+jessegoodier@users.noreply.github.com>"
+    }
+  }
+}
