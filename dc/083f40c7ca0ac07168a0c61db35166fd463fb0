@@ -1,0 +1,18 @@
+pkg/costmodel/allocation_helpers.go
+  h_cca6aa2712613d 1681-1682,1690,1750,2351-2357,2470-2476,2480,2494,2498,2505-2525,2557,2564,2576-2577,2591,2603,2615-2616,2630
+pkg/costmodel/allocation_types.go
+  h_cca6aa2712613d 19-23,235-238,259-267
+pkg/costmodel/allocation_unmounted_test.go
+  h_cca6aa2712613d 33,35-49,54-56,62-63,70-71,77-78,213-214,236,239-240,242-250,305-307,335,343-354
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc083f40c7ca0ac07168a0c61db35166fd463fb0",
+  "prompts": {},
+  "humans": {
+    "h_cca6aa2712613d": {
+      "author": "jesse goodier <31039225+jessegoodier@users.noreply.github.com>"
+    }
+  }
+}
